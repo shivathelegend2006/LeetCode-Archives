@@ -106,6 +106,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0462-minimum-moves-to-equal-array-elements-ii](https://github.com/shivathelegend2006/LeetCode-Archives/tree/master/0462-minimum-moves-to-equal-array-elements-ii) |
 | [0509-fibonacci-number](https://github.com/shivathelegend2006/LeetCode-Archives/tree/master/0509-fibonacci-number) |
 | [0973-k-closest-points-to-origin](https://github.com/shivathelegend2006/LeetCode-Archives/tree/master/0973-k-closest-points-to-origin) |
+| [1201-ugly-number-iii](https://github.com/shivathelegend2006/LeetCode-Archives/tree/master/1201-ugly-number-iii) |
 | [1342-number-of-steps-to-reduce-a-number-to-zero](https://github.com/shivathelegend2006/LeetCode-Archives/tree/master/1342-number-of-steps-to-reduce-a-number-to-zero) |
 | [1352-product-of-the-last-k-numbers](https://github.com/shivathelegend2006/LeetCode-Archives/tree/master/1352-product-of-the-last-k-numbers) |
 | [1486-xor-operation-in-an-array](https://github.com/shivathelegend2006/LeetCode-Archives/tree/master/1486-xor-operation-in-an-array) |
@@ -486,6 +487,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0258-add-digits](https://github.com/shivathelegend2006/LeetCode-Archives/tree/master/0258-add-digits) |
+| [1201-ugly-number-iii](https://github.com/shivathelegend2006/LeetCode-Archives/tree/master/1201-ugly-number-iii) |
 | [2413-smallest-even-multiple](https://github.com/shivathelegend2006/LeetCode-Archives/tree/master/2413-smallest-even-multiple) |
 ## Divide and Conquer
 |  |
@@ -510,6 +512,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0367-valid-perfect-square](https://github.com/shivathelegend2006/LeetCode-Archives/tree/master/0367-valid-perfect-square) |
 | [0875-koko-eating-bananas](https://github.com/shivathelegend2006/LeetCode-Archives/tree/master/0875-koko-eating-bananas) |
 | [0981-time-based-key-value-store](https://github.com/shivathelegend2006/LeetCode-Archives/tree/master/0981-time-based-key-value-store) |
+| [1201-ugly-number-iii](https://github.com/shivathelegend2006/LeetCode-Archives/tree/master/1201-ugly-number-iii) |
 ## Stack
 |  |
 | ------- |
@@ -671,6 +674,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0062-unique-paths](https://github.com/shivathelegend2006/LeetCode-Archives/tree/master/0062-unique-paths) |
+| [1201-ugly-number-iii](https://github.com/shivathelegend2006/LeetCode-Archives/tree/master/1201-ugly-number-iii) |
 ## Graph Theory
 |  |
 | ------- |
@@ -836,4 +840,20 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [3937-minimum-operations-to-make-array-modulo-alternating-i](https://github.com/shivathelegend2006/LeetCode-Archives/tree/master/3937-minimum-operations-to-make-array-modulo-alternating-i) |
+## Least Common Multiple
+|  |
+| ------- |
+| [1201-ugly-number-iii](https://github.com/shivathelegend2006/LeetCode-Archives/tree/master/1201-ugly-number-iii) |
+## Euclidean Algorithm
+|  |
+| ------- |
+| [1201-ugly-number-iii](https://github.com/shivathelegend2006/LeetCode-Archives/tree/master/1201-ugly-number-iii) |
+## Greatest Common Divisor
+|  |
+| ------- |
+| [1201-ugly-number-iii](https://github.com/shivathelegend2006/LeetCode-Archives/tree/master/1201-ugly-number-iii) |
+## Inclusion-Exclusion Principle
+|  |
+| ------- |
+| [1201-ugly-number-iii](https://github.com/shivathelegend2006/LeetCode-Archives/tree/master/1201-ugly-number-iii) |
 <!---LeetCode Topics End-->
