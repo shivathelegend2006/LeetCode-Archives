@@ -1,5 +1,27 @@
 class Solution:
     def minimumAverageDifference(self, nums: list[int]) -> int:
+        #the below is cleaner code, the orginal code is below the current one
+        n = len(nums)
+        total = sum(nums)
+        ls = 0 #left sum
+        best_idx = 0
+        min_diff = float('inf')
+
+        for i, num in enumerate(nums):
+            ls += num
+            rs = total - ls #right sum
+            la = ls // (i+1)
+            ra = rs // (n - i - 1) if i < n - 1 else 0
+
+            diff = abs(la - ra)
+            if diff < min_diff:
+                min_diff = diff
+                best_idx = i
+        return best_idx
+
+
+        '''
+        below is the orginal code
         f = [nums[0]]
         b = [sum(nums)]
         n = len(nums)
@@ -21,3 +43,4 @@ class Solution:
         if f[n-1]//n < md:
             mi = n-1
         return mi
+        '''
