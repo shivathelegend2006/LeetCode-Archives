@@ -279,6 +279,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2013-detect-squares](https://github.com/shivathelegend2006/LeetCode-Archives/tree/master/2013-detect-squares) |
 | [2244-minimum-rounds-to-complete-all-tasks](https://github.com/shivathelegend2006/LeetCode-Archives/tree/master/2244-minimum-rounds-to-complete-all-tasks) |
 | [2256-minimum-average-difference](https://github.com/shivathelegend2006/LeetCode-Archives/tree/master/2256-minimum-average-difference) |
+| [2295-replace-elements-in-an-array](https://github.com/shivathelegend2006/LeetCode-Archives/tree/master/2295-replace-elements-in-an-array) |
 | [2301-match-substring-after-replacement](https://github.com/shivathelegend2006/LeetCode-Archives/tree/master/2301-match-substring-after-replacement) |
 | [2567-minimum-score-by-changing-two-elements](https://github.com/shivathelegend2006/LeetCode-Archives/tree/master/2567-minimum-score-by-changing-two-elements) |
 | [2798-number-of-employees-who-met-the-target](https://github.com/shivathelegend2006/LeetCode-Archives/tree/master/2798-number-of-employees-who-met-the-target) |
@@ -330,6 +331,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1386-cinema-seat-allocation](https://github.com/shivathelegend2006/LeetCode-Archives/tree/master/1386-cinema-seat-allocation) |
 | [2013-detect-squares](https://github.com/shivathelegend2006/LeetCode-Archives/tree/master/2013-detect-squares) |
 | [2244-minimum-rounds-to-complete-all-tasks](https://github.com/shivathelegend2006/LeetCode-Archives/tree/master/2244-minimum-rounds-to-complete-all-tasks) |
+| [2295-replace-elements-in-an-array](https://github.com/shivathelegend2006/LeetCode-Archives/tree/master/2295-replace-elements-in-an-array) |
 | [2301-match-substring-after-replacement](https://github.com/shivathelegend2006/LeetCode-Archives/tree/master/2301-match-substring-after-replacement) |
 | [3043-find-the-length-of-the-longest-common-prefix](https://github.com/shivathelegend2006/LeetCode-Archives/tree/master/3043-find-the-length-of-the-longest-common-prefix) |
 | [3331-find-subtree-sizes-after-changes](https://github.com/shivathelegend2006/LeetCode-Archives/tree/master/3331-find-subtree-sizes-after-changes) |
@@ -378,6 +380,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0258-add-digits](https://github.com/shivathelegend2006/LeetCode-Archives/tree/master/0258-add-digits) |
 | [0566-reshape-the-matrix](https://github.com/shivathelegend2006/LeetCode-Archives/tree/master/0566-reshape-the-matrix) |
 | [1688-count-of-matches-in-tournament](https://github.com/shivathelegend2006/LeetCode-Archives/tree/master/1688-count-of-matches-in-tournament) |
+| [2295-replace-elements-in-an-array](https://github.com/shivathelegend2006/LeetCode-Archives/tree/master/2295-replace-elements-in-an-array) |
 | [3507-minimum-pair-removal-to-sort-array-i](https://github.com/shivathelegend2006/LeetCode-Archives/tree/master/3507-minimum-pair-removal-to-sort-array-i) |
 | [3510-minimum-pair-removal-to-sort-array-ii](https://github.com/shivathelegend2006/LeetCode-Archives/tree/master/3510-minimum-pair-removal-to-sort-array-ii) |
 ## Doubly-Linked List
