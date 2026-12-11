@@ -33,6 +33,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0763-partition-labels](https://github.com/shivathelegend2006/LeetCode-Archives/tree/master/0763-partition-labels) |
 | [0876-middle-of-the-linked-list](https://github.com/shivathelegend2006/LeetCode-Archives/tree/master/0876-middle-of-the-linked-list) |
 | [1877-minimize-maximum-pair-sum-in-array](https://github.com/shivathelegend2006/LeetCode-Archives/tree/master/1877-minimize-maximum-pair-sum-in-array) |
+| [3983-subsequence-after-one-replacement](https://github.com/shivathelegend2006/LeetCode-Archives/tree/master/3983-subsequence-after-one-replacement) |
 ## String
 |  |
 | ------- |
@@ -85,6 +86,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [3106-lexicographically-smallest-string-after-operations-with-constraint](https://github.com/shivathelegend2006/LeetCode-Archives/tree/master/3106-lexicographically-smallest-string-after-operations-with-constraint) |
 | [3331-find-subtree-sizes-after-changes](https://github.com/shivathelegend2006/LeetCode-Archives/tree/master/3331-find-subtree-sizes-after-changes) |
 | [3365-rearrange-k-substrings-to-form-target-string](https://github.com/shivathelegend2006/LeetCode-Archives/tree/master/3365-rearrange-k-substrings-to-form-target-string) |
+| [3983-subsequence-after-one-replacement](https://github.com/shivathelegend2006/LeetCode-Archives/tree/master/3983-subsequence-after-one-replacement) |
 ## Math
 |  |
 | ------- |
