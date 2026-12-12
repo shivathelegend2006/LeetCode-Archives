@@ -124,6 +124,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2469-convert-the-temperature](https://github.com/shivathelegend2006/LeetCode-Archives/tree/master/2469-convert-the-temperature) |
 | [2651-calculate-delayed-arrival-time](https://github.com/shivathelegend2006/LeetCode-Archives/tree/master/2651-calculate-delayed-arrival-time) |
 | [2769-find-the-maximum-achievable-number](https://github.com/shivathelegend2006/LeetCode-Archives/tree/master/2769-find-the-maximum-achievable-number) |
+| [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/shivathelegend2006/LeetCode-Archives/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
 | [3789-minimum-cost-to-acquire-required-items](https://github.com/shivathelegend2006/LeetCode-Archives/tree/master/3789-minimum-cost-to-acquire-required-items) |
 ## Dynamic Programming
 |  |
@@ -293,6 +294,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [3507-minimum-pair-removal-to-sort-array-i](https://github.com/shivathelegend2006/LeetCode-Archives/tree/master/3507-minimum-pair-removal-to-sort-array-i) |
 | [3510-minimum-pair-removal-to-sort-array-ii](https://github.com/shivathelegend2006/LeetCode-Archives/tree/master/3510-minimum-pair-removal-to-sort-array-ii) |
 | [3644-maximum-k-to-sort-a-permutation](https://github.com/shivathelegend2006/LeetCode-Archives/tree/master/3644-maximum-k-to-sort-a-permutation) |
+| [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/shivathelegend2006/LeetCode-Archives/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
 | [3737-count-subarrays-with-majority-element-i](https://github.com/shivathelegend2006/LeetCode-Archives/tree/master/3737-count-subarrays-with-majority-element-i) |
 | [3882-minimum-xor-path-in-a-grid](https://github.com/shivathelegend2006/LeetCode-Archives/tree/master/3882-minimum-xor-path-in-a-grid) |
 | [3937-minimum-operations-to-make-array-modulo-alternating-i](https://github.com/shivathelegend2006/LeetCode-Archives/tree/master/3937-minimum-operations-to-make-array-modulo-alternating-i) |
@@ -437,6 +439,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2567-minimum-score-by-changing-two-elements](https://github.com/shivathelegend2006/LeetCode-Archives/tree/master/2567-minimum-score-by-changing-two-elements) |
 | [3106-lexicographically-smallest-string-after-operations-with-constraint](https://github.com/shivathelegend2006/LeetCode-Archives/tree/master/3106-lexicographically-smallest-string-after-operations-with-constraint) |
 | [3424-minimum-cost-to-make-arrays-identical](https://github.com/shivathelegend2006/LeetCode-Archives/tree/master/3424-minimum-cost-to-make-arrays-identical) |
+| [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/shivathelegend2006/LeetCode-Archives/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
 | [3789-minimum-cost-to-acquire-required-items](https://github.com/shivathelegend2006/LeetCode-Archives/tree/master/3789-minimum-cost-to-acquire-required-items) |
 ## Sorting
 |  |
@@ -469,6 +472,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2567-minimum-score-by-changing-two-elements](https://github.com/shivathelegend2006/LeetCode-Archives/tree/master/2567-minimum-score-by-changing-two-elements) |
 | [3365-rearrange-k-substrings-to-form-target-string](https://github.com/shivathelegend2006/LeetCode-Archives/tree/master/3365-rearrange-k-substrings-to-form-target-string) |
 | [3424-minimum-cost-to-make-arrays-identical](https://github.com/shivathelegend2006/LeetCode-Archives/tree/master/3424-minimum-cost-to-make-arrays-identical) |
+| [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/shivathelegend2006/LeetCode-Archives/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
 ## Sliding Window
 |  |
 | ------- |
