@@ -302,6 +302,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/shivathelegend2006/LeetCode-Archives/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
 | [3737-count-subarrays-with-majority-element-i](https://github.com/shivathelegend2006/LeetCode-Archives/tree/master/3737-count-subarrays-with-majority-element-i) |
 | [3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element](https://github.com/shivathelegend2006/LeetCode-Archives/tree/master/3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element) |
+| [3872-longest-arithmetic-sequence-after-changing-at-most-one-element](https://github.com/shivathelegend2006/LeetCode-Archives/tree/master/3872-longest-arithmetic-sequence-after-changing-at-most-one-element) |
 | [3882-minimum-xor-path-in-a-grid](https://github.com/shivathelegend2006/LeetCode-Archives/tree/master/3882-minimum-xor-path-in-a-grid) |
 | [3937-minimum-operations-to-make-array-modulo-alternating-i](https://github.com/shivathelegend2006/LeetCode-Archives/tree/master/3937-minimum-operations-to-make-array-modulo-alternating-i) |
 ## Hash Table
@@ -876,6 +877,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Enumeration
 |  |
 | ------- |
+| [3872-longest-arithmetic-sequence-after-changing-at-most-one-element](https://github.com/shivathelegend2006/LeetCode-Archives/tree/master/3872-longest-arithmetic-sequence-after-changing-at-most-one-element) |
 | [3937-minimum-operations-to-make-array-modulo-alternating-i](https://github.com/shivathelegend2006/LeetCode-Archives/tree/master/3937-minimum-operations-to-make-array-modulo-alternating-i) |
 ## Least Common Multiple
 |  |
