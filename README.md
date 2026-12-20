@@ -285,6 +285,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1992-find-all-groups-of-farmland](https://github.com/shivathelegend2006/LeetCode-Archives/tree/master/1992-find-all-groups-of-farmland) |
 | [2013-detect-squares](https://github.com/shivathelegend2006/LeetCode-Archives/tree/master/2013-detect-squares) |
 | [2090-k-radius-subarray-averages](https://github.com/shivathelegend2006/LeetCode-Archives/tree/master/2090-k-radius-subarray-averages) |
+| [2104-sum-of-subarray-ranges](https://github.com/shivathelegend2006/LeetCode-Archives/tree/master/2104-sum-of-subarray-ranges) |
 | [2244-minimum-rounds-to-complete-all-tasks](https://github.com/shivathelegend2006/LeetCode-Archives/tree/master/2244-minimum-rounds-to-complete-all-tasks) |
 | [2256-minimum-average-difference](https://github.com/shivathelegend2006/LeetCode-Archives/tree/master/2256-minimum-average-difference) |
 | [2295-replace-elements-in-an-array](https://github.com/shivathelegend2006/LeetCode-Archives/tree/master/2295-replace-elements-in-an-array) |
@@ -556,6 +557,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0678-valid-parenthesis-string](https://github.com/shivathelegend2006/LeetCode-Archives/tree/master/0678-valid-parenthesis-string) |
 | [0739-daily-temperatures](https://github.com/shivathelegend2006/LeetCode-Archives/tree/master/0739-daily-temperatures) |
 | [0853-car-fleet](https://github.com/shivathelegend2006/LeetCode-Archives/tree/master/0853-car-fleet) |
+| [2104-sum-of-subarray-ranges](https://github.com/shivathelegend2006/LeetCode-Archives/tree/master/2104-sum-of-subarray-ranges) |
 ## Monotonic Stack
 |  |
 | ------- |
@@ -563,6 +565,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0316-remove-duplicate-letters](https://github.com/shivathelegend2006/LeetCode-Archives/tree/master/0316-remove-duplicate-letters) |
 | [0739-daily-temperatures](https://github.com/shivathelegend2006/LeetCode-Archives/tree/master/0739-daily-temperatures) |
 | [0853-car-fleet](https://github.com/shivathelegend2006/LeetCode-Archives/tree/master/0853-car-fleet) |
+| [2104-sum-of-subarray-ranges](https://github.com/shivathelegend2006/LeetCode-Archives/tree/master/2104-sum-of-subarray-ranges) |
 ## Tree
 |  |
 | ------- |
