@@ -80,6 +80,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1202-smallest-string-with-swaps](https://github.com/shivathelegend2006/LeetCode-Archives/tree/master/1202-smallest-string-with-swaps) |
 | [1208-get-equal-substrings-within-budget](https://github.com/shivathelegend2006/LeetCode-Archives/tree/master/1208-get-equal-substrings-within-budget) |
 | [1663-smallest-string-with-a-given-numeric-value](https://github.com/shivathelegend2006/LeetCode-Archives/tree/master/1663-smallest-string-with-a-given-numeric-value) |
+| [2060-check-if-an-original-string-exists-given-two-encoded-strings](https://github.com/shivathelegend2006/LeetCode-Archives/tree/master/2060-check-if-an-original-string-exists-given-two-encoded-strings) |
 | [2301-match-substring-after-replacement](https://github.com/shivathelegend2006/LeetCode-Archives/tree/master/2301-match-substring-after-replacement) |
 | [2409-count-days-spent-together](https://github.com/shivathelegend2006/LeetCode-Archives/tree/master/2409-count-days-spent-together) |
 | [2914-minimum-number-of-changes-to-make-binary-string-beautiful](https://github.com/shivathelegend2006/LeetCode-Archives/tree/master/2914-minimum-number-of-changes-to-make-binary-string-beautiful) |
@@ -168,6 +169,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0787-cheapest-flights-within-k-stops](https://github.com/shivathelegend2006/LeetCode-Archives/tree/master/0787-cheapest-flights-within-k-stops) |
 | [1143-longest-common-subsequence](https://github.com/shivathelegend2006/LeetCode-Archives/tree/master/1143-longest-common-subsequence) |
 | [1524-number-of-sub-arrays-with-odd-sum](https://github.com/shivathelegend2006/LeetCode-Archives/tree/master/1524-number-of-sub-arrays-with-odd-sum) |
+| [2060-check-if-an-original-string-exists-given-two-encoded-strings](https://github.com/shivathelegend2006/LeetCode-Archives/tree/master/2060-check-if-an-original-string-exists-given-two-encoded-strings) |
 | [2915-length-of-the-longest-subsequence-that-sums-to-target](https://github.com/shivathelegend2006/LeetCode-Archives/tree/master/2915-length-of-the-longest-subsequence-that-sums-to-target) |
 | [3418-maximum-amount-of-money-robot-can-earn](https://github.com/shivathelegend2006/LeetCode-Archives/tree/master/3418-maximum-amount-of-money-robot-can-earn) |
 | [3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element](https://github.com/shivathelegend2006/LeetCode-Archives/tree/master/3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element) |
