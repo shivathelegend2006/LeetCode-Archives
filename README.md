@@ -301,6 +301,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [3424-minimum-cost-to-make-arrays-identical](https://github.com/shivathelegend2006/LeetCode-Archives/tree/master/3424-minimum-cost-to-make-arrays-identical) |
 | [3507-minimum-pair-removal-to-sort-array-i](https://github.com/shivathelegend2006/LeetCode-Archives/tree/master/3507-minimum-pair-removal-to-sort-array-i) |
 | [3510-minimum-pair-removal-to-sort-array-ii](https://github.com/shivathelegend2006/LeetCode-Archives/tree/master/3510-minimum-pair-removal-to-sort-array-ii) |
+| [3546-equal-sum-grid-partition-i](https://github.com/shivathelegend2006/LeetCode-Archives/tree/master/3546-equal-sum-grid-partition-i) |
 | [3644-maximum-k-to-sort-a-permutation](https://github.com/shivathelegend2006/LeetCode-Archives/tree/master/3644-maximum-k-to-sort-a-permutation) |
 | [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/shivathelegend2006/LeetCode-Archives/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
 | [3737-count-subarrays-with-majority-element-i](https://github.com/shivathelegend2006/LeetCode-Archives/tree/master/3737-count-subarrays-with-majority-element-i) |
@@ -513,6 +514,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1878-get-biggest-three-rhombus-sums-in-a-grid](https://github.com/shivathelegend2006/LeetCode-Archives/tree/master/1878-get-biggest-three-rhombus-sums-in-a-grid) |
 | [1992-find-all-groups-of-farmland](https://github.com/shivathelegend2006/LeetCode-Archives/tree/master/1992-find-all-groups-of-farmland) |
 | [3418-maximum-amount-of-money-robot-can-earn](https://github.com/shivathelegend2006/LeetCode-Archives/tree/master/3418-maximum-amount-of-money-robot-can-earn) |
+| [3546-equal-sum-grid-partition-i](https://github.com/shivathelegend2006/LeetCode-Archives/tree/master/3546-equal-sum-grid-partition-i) |
 | [3882-minimum-xor-path-in-a-grid](https://github.com/shivathelegend2006/LeetCode-Archives/tree/master/3882-minimum-xor-path-in-a-grid) |
 ## Number Theory
 |  |
@@ -779,6 +781,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1524-number-of-sub-arrays-with-odd-sum](https://github.com/shivathelegend2006/LeetCode-Archives/tree/master/1524-number-of-sub-arrays-with-odd-sum) |
 | [1878-get-biggest-three-rhombus-sums-in-a-grid](https://github.com/shivathelegend2006/LeetCode-Archives/tree/master/1878-get-biggest-three-rhombus-sums-in-a-grid) |
 | [2256-minimum-average-difference](https://github.com/shivathelegend2006/LeetCode-Archives/tree/master/2256-minimum-average-difference) |
+| [3546-equal-sum-grid-partition-i](https://github.com/shivathelegend2006/LeetCode-Archives/tree/master/3546-equal-sum-grid-partition-i) |
 | [3737-count-subarrays-with-majority-element-i](https://github.com/shivathelegend2006/LeetCode-Archives/tree/master/3737-count-subarrays-with-majority-element-i) |
 ## Data Stream
 |  |
@@ -882,6 +885,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Enumeration
 |  |
 | ------- |
+| [3546-equal-sum-grid-partition-i](https://github.com/shivathelegend2006/LeetCode-Archives/tree/master/3546-equal-sum-grid-partition-i) |
 | [3872-longest-arithmetic-sequence-after-changing-at-most-one-element](https://github.com/shivathelegend2006/LeetCode-Archives/tree/master/3872-longest-arithmetic-sequence-after-changing-at-most-one-element) |
 | [3937-minimum-operations-to-make-array-modulo-alternating-i](https://github.com/shivathelegend2006/LeetCode-Archives/tree/master/3937-minimum-operations-to-make-array-modulo-alternating-i) |
 ## Least Common Multiple
